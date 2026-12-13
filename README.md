@@ -1,0 +1,4 @@
+# Tiny Maze Shortest Path
+![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.svg)![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/yylunpdo/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/rank.svg)![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/yylunpdo/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/reward.svg)
+[make.fun bounty](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d) (2 USDC pot): golfed BFS over each ASCII maze, exact 4-direction S to E distance or -1, in the fewest Python bytes.
+Run: `python3 main.py` reads `/input/<id>.in`, writes `/output/<id>.out`.
